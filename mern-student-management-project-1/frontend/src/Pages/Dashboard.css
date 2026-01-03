@@ -1,0 +1,145 @@
+.dashboard-container{
+    width: 70%;
+    margin: auto;
+    position: relative;
+    margin-top: 3%;
+    background-color: rgba(182, 64, 206, 0.568);
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    padding: 20px;
+}
+.dashboard-container h2{
+    color: pink;
+    font-size: 2rem;
+    font-family: "Winky Sans", sans-serif;
+}
+.dashboard-container h2 span{
+    font-family: "Cookie", cursive;
+    color: plum;
+}
+.dashboard-container button{
+     font-family: "Winky Sans", sans-serif;
+    position: relative;
+    margin-top: 2%;
+    font-size: 15px;
+    width: 20%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: plum;
+    box-shadow: 5px 5px 5px black;
+    cursor: pointer;
+}
+.dashboard-container h3{
+    color: pink;
+    text-decoration: underline;
+    font-family: "Winky Sans", sans-serif;
+}
+.dashboard-container input{
+    position: relative;
+    margin-top: 3%;
+    width: 90%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.dashboard-container input::placeholder{
+    color: black;
+}
+.edit, .delete{
+    width: 100% !important;
+}
+.student-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 5%;
+    font-family: "Winky Sans", sans-serif;
+    color: white;
+    padding: 10px;
+    border-bottom: 1px dashed white;
+}
+.dashboard-container button:hover{
+    cursor: pointer;
+    box-shadow: inset 5px 5px 5px black;
+}
+/* 🔹 Large Tablets & Small Laptops (<= 1024px) */
+@media (max-width: 1024px) {
+  .dashboard-container {
+    width: 85%;
+  }
+
+  .dashboard-container button {
+    width: 30%;
+  }
+
+  .student-list {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3%;
+  }
+}
+
+/* 🔹 Tablets (<= 768px) */
+@media (max-width: 768px) {
+  .dashboard-container {
+    width: 95%;
+    margin-top: 5%;
+    padding: 15px;
+  }
+
+  .dashboard-container h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .dashboard-container button {
+    width: 50%;
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .dashboard-container input {
+    width: 90%;
+  }
+
+  .student-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    font-size: 14px;
+  }
+}
+
+/* 🔹 Mobile (<= 480px) */
+@media (max-width: 480px) {
+  .dashboard-container {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .dashboard-container h2 {
+    font-size: 1.3rem;
+  }
+
+  .dashboard-container h3 {
+    font-size: 1.1rem;
+  }
+
+  .dashboard-container button {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .student-list {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .edit,
+  .delete {
+    width: 100% !important;
+  }
+}

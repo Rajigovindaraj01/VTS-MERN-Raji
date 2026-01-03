@@ -1,0 +1,403 @@
+.register-container{
+     width: 70%;
+    margin: auto;
+    position: relative;
+    margin-top: 3%;
+    background-color: rgba(182, 64, 206, 0.568);
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 2fr 3fr;
+    gap: 5%;
+}
+.register-col1{
+    width: 100%;
+    aspect-ratio: 4/6;
+}
+.register-col1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px 0 0 20px;
+}
+.register-col2 h2{
+    font-family: "Cookie", cursive;
+    font-size: 3rem;
+}
+.register-col2 input{
+    position: relative;
+    margin-top: 3%;
+    width: 90%;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 select{
+    position: relative;
+    margin-top: 5%;
+    width: 25%;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 button{
+    font-family: "Winky Sans", sans-serif;
+    position: relative;
+    margin-top: 5%;
+    font-size: 20px;
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: plum;
+    box-shadow: 5px 5px 5px black;
+}
+.register-col2 button:hover{
+    cursor: pointer;
+    box-shadow: inset 5px 5px 5px black;
+}
+@media (min-width:300px) and (max-width:400px) {
+    .register-container{
+     width: 80%;
+    margin: auto;
+    position: relative;
+    margin-top: 3%;
+    background-color: rgba(182, 64, 206, 0.568);
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr;
+    gap: 0%;
+}
+.register-col1{
+    width: 100%;
+    aspect-ratio: 4/6;
+}
+.register-col1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0px 0 0 0px;
+}
+.register-col2{
+    padding: 20px;
+}
+.register-col2 h2{
+    font-family: "Cookie", cursive;
+    font-size: 2rem;
+}
+.register-col2 input{
+    position: relative;
+    margin-top: 3%;
+    width: 70%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 select{
+    position: relative;
+    margin-top: 5%;
+    width: 55%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 button{
+    font-family: "Winky Sans", sans-serif;
+    position: relative;
+    margin-top: 5%;
+    font-size: 15px;
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: plum;
+    box-shadow: 5px 5px 5px black;
+}
+.register-col2 button:hover{
+    cursor: pointer;
+    box-shadow: inset 5px 5px 5px black;
+}
+}
+@media (min-width:401px) and (max-width:576px) {
+    .register-container{
+     width: 80%;
+    margin: auto;
+    position: relative;
+    margin-top: 3%;
+    background-color: rgba(182, 64, 206, 0.568);
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr;
+    gap: 0%;
+}
+.register-col1{
+    width: 100%;
+    aspect-ratio: 4/6;
+}
+.register-col1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0px 0 0 0px;
+}
+.register-col2{
+    padding: 20px;
+}
+.register-col2 h2{
+    font-family: "Cookie", cursive;
+    font-size: 2rem;
+}
+.register-col2 input{
+    position: relative;
+    margin-top: 3%;
+    width: 80%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 select{
+    position: relative;
+    margin-top: 5%;
+    width: 55%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 button{
+    font-family: "Winky Sans", sans-serif;
+    position: relative;
+    margin-top: 5%;
+    font-size: 15px;
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: plum;
+    box-shadow: 5px 5px 5px black;
+}
+.register-col2 button:hover{
+    cursor: pointer;
+    box-shadow: inset 5px 5px 5px black;
+}
+}
+@media (min-width:577px) and (max-width:768px) {
+    .register-container{
+     width: 80%;
+    margin: auto;
+    position: relative;
+    margin-top: 3%;
+    background-color: rgba(182, 64, 206, 0.568);
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 0%;
+}
+.register-col1{
+    width: 100%;
+    aspect-ratio: 4/6;
+}
+.register-col1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0px 0 0 0px;
+}
+.register-col2{
+    padding: 20px;
+}
+.register-col2 h2{
+    font-family: "Cookie", cursive;
+    font-size: 2rem;
+}
+.register-col2 input{
+    position: relative;
+    margin-top: 3%;
+    width: 80%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 select{
+    position: relative;
+    margin-top: 5%;
+    width: 55%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 button{
+    font-family: "Winky Sans", sans-serif;
+    position: relative;
+    margin-top: 5%;
+    font-size: 15px;
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: plum;
+    box-shadow: 5px 5px 5px black;
+}
+.register-col2 button:hover{
+    cursor: pointer;
+    box-shadow: inset 5px 5px 5px black;
+}
+}
+@media (min-width:769px) and (max-width:992px) {
+    .register-container{
+     width: 80%;
+    margin: auto;
+    position: relative;
+    margin-top: 3%;
+    background-color: rgba(182, 64, 206, 0.568);
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 2fr 3fr;
+    gap: 0%;
+}
+.register-col1{
+    width: 100%;
+    aspect-ratio: 4/6;
+}
+.register-col1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0px 0 0 0px;
+}
+.register-col2{
+    padding: 20px;
+}
+.register-col2 h2{
+    font-family: "Cookie", cursive;
+    font-size: 2rem;
+}
+.register-col2 input{
+    position: relative;
+    margin-top: 3%;
+    width: 80%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 select{
+    position: relative;
+    margin-top: 5%;
+    width: 55%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 button{
+    font-family: "Winky Sans", sans-serif;
+    position: relative;
+    margin-top: 5%;
+    font-size: 15px;
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: plum;
+    box-shadow: 5px 5px 5px black;
+}
+.register-col2 button:hover{
+    cursor: pointer;
+    box-shadow: inset 5px 5px 5px black;
+}
+}
+@media (min-width:993px) and (max-width:1200px) {
+    .register-container{
+     width: 80%;
+    margin: auto;
+    position: relative;
+    margin-top: 3%;
+    background-color: rgba(182, 64, 206, 0.568);
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 2fr 3fr;
+    gap: 0%;
+}
+.register-col1{
+    width: 100%;
+    aspect-ratio: 4/6;
+}
+.register-col1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0px 0 0 0px;
+}
+.register-col2{
+    padding: 20px;
+}
+.register-col2 h2{
+    font-family: "Cookie", cursive;
+    font-size: 2rem;
+}
+.register-col2 input{
+    position: relative;
+    margin-top: 3%;
+    width: 80%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 select{
+    position: relative;
+    margin-top: 5%;
+    width: 55%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(218, 119, 218);
+    box-shadow: 0 0 10px black;
+}
+.register-col2 button{
+    font-family: "Winky Sans", sans-serif;
+    position: relative;
+    margin-top: 5%;
+    font-size: 15px;
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: plum;
+    box-shadow: 5px 5px 5px black;
+}
+.register-col2 button:hover{
+    cursor: pointer;
+    box-shadow: inset 5px 5px 5px black;
+}
+}
